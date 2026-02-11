@@ -1,0 +1,74 @@
+/* index.css — project-level stylesheet (keeps dev server requests valid)
+   This file is intentionally minimal because Tailwind is loaded via CDN in
+   `index.html`. Add project-specific CSS here. */
+
+:root {
+  --bg: #0f172a;
+  --fg: #f8fafc;
+}
+
+/* Small sensible defaults */
+* { box-sizing: border-box; }
+html,body,#root { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); }
+
+/* Example utility override you can expand */
+.container { max-width: 1200px; margin: 0 auto; padding: 1rem; }
+
+/* Gradient animation for backgrounds */
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Animation delays for staggered effects */
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Drop animation */
+@keyframes drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-100px) scale(0.8);
+  }
+  70% {
+    transform: translateY(10px) scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-drop {
+  animation: drop 0.5s ease-out;
+}
+

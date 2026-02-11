@@ -1,0 +1,7 @@
+{
+  "name": "Memory Stacker Pro",
+  "description": "A high-stakes memory-based stacking game where you reconstruct complex sequences under pressure.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
